@@ -1,1 +1,4 @@
-# 3P20262027-ASP.NET-MVC
+ASP.NET-MVC
+
+# docker 
+docker compose up -d

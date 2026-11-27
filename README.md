@@ -14,4 +14,7 @@ dotnet watch run
 
 # fazer a migracao 
 dotnet ef migrations add CriarTabelaDepartment
+
+
+
 dotnet ef database update

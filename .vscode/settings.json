@@ -1,3 +1,4 @@
 {
-    "dotnet.defaultSolution": "EmployeesManagement.sln"
+    "dotnet.defaultSolution": "EmployeesManagement.sln",
+    "github.copilot.chat.copilotDebugCommand.enabled": false
 }

@@ -99,6 +99,29 @@ namespace EmployeesManagement.Migrations
 
                     b.ToTable("Functions");
                 });
+
+            modelBuilder.Entity("EmployeesManagement.Models.Service", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Servico")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<decimal>("ValorHora")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<bool>("ativo")
+                        .HasColumnType("bit");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Services");
+                });
 #pragma warning restore 612, 618
         }
     }
